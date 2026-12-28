@@ -1,2 +1,4 @@
-import ingredients from './pancake_recipe.ts';
-console.log("Whisk ingredients, cook on griddle until golden.");
+/* Perfect Pancake Recipe */
+import ingredients from "./pancake_recipe.ts";
+console.log("Ingredients:", ingredients.join(", "));
+console.log("Whisk ingredients, cook until golden brown.");
