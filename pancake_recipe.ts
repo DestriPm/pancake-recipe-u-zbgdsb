@@ -4,9 +4,9 @@ const ingredients = [
   "1 tbsp sugar",
   "2 tsp baking powder",
   "1/4 tsp salt",
-  "1 egg",
+  "1 large egg",
   "3/4 cup milk",
-  "2 tbsp butter"
+  "2 tbsp melted butter"
 ];
-console.log("Whisk ingredients, cook on griddle until golden.");
+console.log("Whisk ingredients, cook until golden.");
 export default ingredients;
