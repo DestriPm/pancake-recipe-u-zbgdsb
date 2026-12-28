@@ -1,1 +1,1 @@
-console.log("Whisk 1 cup all-purpose flour, 1 tbsp sugar, 2 tsp baking powder, 1/4 tsp salt, 1 large egg, 3/4 cup whole milk, and 2 tbsp melted butter until just smooth, let rest 5 minutes, then cook 1/4 cup portions on a buttered hot skillet until bubbly, flip, and cook until golden brown.");
+console.log("Whisk 1 cup flour, 1 tbsp sugar, 2 tsp baking powder, 1/4 tsp salt, 1 egg, 3/4 cup milk, 2 tbsp melted butter; cook on hot skillet until golden brown.");
